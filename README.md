@@ -1,2 +1,0 @@
-# bridgelabz-training
-for learning
