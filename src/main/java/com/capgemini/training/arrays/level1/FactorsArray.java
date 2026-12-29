@@ -1,4 +1,4 @@
-// Program to find all factors of a positive integer and store them in a dynamically resized array
+package com.capgemini.training.arrays.level1;// Program to find all factors of a positive integer and store them in a dynamically resized array
 import java.util.Scanner;
 
 class FactorsArray {

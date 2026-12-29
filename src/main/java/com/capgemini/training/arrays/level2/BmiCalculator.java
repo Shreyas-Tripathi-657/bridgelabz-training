@@ -1,4 +1,4 @@
-// Program to calculate BMI and weight status for multiple persons using 1D arrays
+package com.capgemini.training.arrays.level2;// Program to calculate BMI and weight status for multiple persons using 1D arrays
 import java.util.Scanner;
 
 class BmiCalculator {
